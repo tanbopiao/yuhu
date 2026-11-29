@@ -1,0 +1,37 @@
+# 玉壶（yuhu）— pot-desktop 收编版
+
+> 玉壶 — 收编存档与社区延续版 of pot-app/pot-desktop (🌈一个跨平台的划词翻译和OCR软件 | A cross-platform software for text translation and recogniti)
+
+## About
+
+- Upstream project: https://github.com/pot-app/pot-desktop
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: GPL-3.0 (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- asset/
+- docs/
+- patches/
+- public/
+- src/
+- src-tauri/
+- updater/
+
+## Key files
+- .gitignore
+- .node-version
+- .prettierignore
+- .prettierrc.json
+- ACKNOWLEDGMENTS.md
+- CHANGELOG
+- LICENSE
+- NOTICE
+- README.md
+- README_EN.md
